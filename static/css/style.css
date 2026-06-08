@@ -1,0 +1,86 @@
+body{
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #334155
+    );
+
+    min-height:100vh;
+    color:white;
+}
+
+.glass-card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 8px 32px rgba(0,0,0,.25);
+}
+
+.title-gradient{
+    background: linear-gradient(
+        90deg,
+        #22c55e,
+        #84cc16,
+        #facc15
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.form-control{
+    background:rgba(255,255,255,0.08);
+    border:none;
+    color:white;
+}
+
+.form-control:focus{
+    background:rgba(255,255,255,0.12);
+    color:white;
+    border:1px solid #22c55e;
+    box-shadow:none;
+}
+
+.form-control::placeholder{
+    color:#cbd5e1;
+}
+
+.btn-predict{
+    background:#22c55e;
+    border:none;
+}
+
+.btn-predict:hover{
+    background:#16a34a;
+}
+
+.result-card{
+    background:linear-gradient(
+        135deg,
+        #16a34a,
+        #22c55e
+    );
+
+    border-radius:20px;
+    color:white;
+}
+
+.info-card{
+    background:rgba(255,255,255,0.06);
+    border-radius:15px;
+}
+
+.section-title{
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.progress{
+    background:rgba(255,255,255,0.2);
+}
+
+.progress-bar{
+    font-weight:bold;
+}
